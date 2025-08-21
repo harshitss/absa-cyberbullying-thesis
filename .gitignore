@@ -1,0 +1,68 @@
+@"
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.log
+*.pkl
+*.pt
+*.pth
+*.ckpt
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Envs
+.venv/
+venv/
+.env
+.env.*
+
+# Data (keep small samples only)
+data/processed/
+data/merged/
+data/runs/
+data/raw/
+!data/sample/**
+
+# Models / outputs
+runs/
+artifacts/
+outputs/
+checkpoints/
+**/checkpoint*/
+**/best*/
+
+# Plots & generated figs (keep docs/)
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.pdf
+!docs/**
+!thesis/figures/**  # if you want specific figures tracked
+
+# LaTeX build files
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.lof
+*.lot
+*.run.xml
+*.bcf
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Archives
+archive/
+"@ | Out-File -Encoding utf8 .gitignore

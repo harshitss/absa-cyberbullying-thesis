@@ -1,0 +1,29 @@
+name: absa_env
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  # GPU + core scientific stack (install via conda for stability on Windows)
+  - pytorch
+  - torchvision
+  - torchaudio
+  - pytorch-cuda=12.1
+  - pandas
+  - numpy
+  - scikit-learn
+  - requests
+  - tqdm
+  - matplotlib
+  - jupyterlab
+  # pip section for packages that are better/newer on PyPI
+  - pip
+  - pip:
+      - transformers==4.41.0
+      - datasets
+      - accelerate
+      - seqeval
+      - emoji
+      - spacy
